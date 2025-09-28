@@ -8,8 +8,8 @@ type ContractConfig struct {
 
 // 默认合约配置
 var DefaultContractConfig = ContractConfig{
-	HQCoin: "0x440ED5CffB7625F2837554D98D4261FF8509DB45", // 需要替换为实际部署的HQCoin合约地址
-	HQNFT:  "0x7B06bEEE851713cdb5ae57a707DE6C68c97cc2E5", // 需要替换为实际部署的HQNFT合约地址
+	HQCoin: "0xc7Aa527F4E2563C92256a20F4DBc7910cf086D56", // HQCoin合约地址
+	HQNFT:  "0x0f1b042D6aF4f4950da6B6f4Ad2AE68b87A10709", // HQNFT合约地址
 }
 
 // 获取合约配置
